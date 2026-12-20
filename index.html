@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Almer De Jesus Acuna Padilla | Systems Engineer &amp; Systems Administrator</title>
+  <meta name="description" content="Systems Engineer with 6+ years administering internal systems, databases, and digital platforms. Open to Relocation to Germany | EU Blue Card Eligible." />
+  <style>
+    :root {
+      --primary: #0f2c59;
+      --primary-dark: #091d3b;
+      --accent: #1e4e8c;
+      --text: #1f2937;
+      --text-muted: #4b5563;
+      --bg: #ffffff;
+      --surface: #f4f7fb;
+      --border: #dbe3ee;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--text);
+      background-color: var(--bg);
+      line-height: 1.6;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Navigation */
+    nav {
+      background-color: var(--primary-dark);
+      color: #ffffff;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    }
+
+    .nav-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      min-height: 60px;
+      gap: 16px;
+    }
+
+    .nav-brand {
+      font-weight: 700;
+      font-size: 0.95rem;
+      letter-spacing: 0.6px;
+      color: #ffffff;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: #e2e8f0;
+      font-size: 0.85rem;
+      font-weight: 500;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    /* Hero Section */
+    header.hero {
+      background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+      color: #ffffff;
+      padding: 72px 0 64px;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      margin-bottom: 10px;
+    }
+
+    .hero .hero-title {
+      font-size: clamp(1.05rem, 2vw, 1.35rem);
+      color: #dbeafe;
+      font-weight: 500;
+      margin-bottom: 12px;
+    }
+
+    .hero .hero-relocation {
+      display: inline-block;
+      background-color: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      color: #ffffff;
+      padding: 6px 14px;
+      border-radius: 4px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      margin-bottom: 10px;
+    }
+
+    .hero .hero-location {
+      font-size: 0.95rem;
+      color: #cbd5e1;
+      margin-bottom: 26px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      border-radius: 4px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+
+    .btn-primary {
+      background-color: #ffffff;
+      color: var(--primary);
+      border: 1px solid #ffffff;
+    }
+
+    .btn-primary:hover {
+      background-color: #e2e8f0;
+      text-decoration: none;
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.65);
+    }
+
+    .btn-outline:hover {
+      background-color: rgba(255, 255, 255, 0.12);
+      text-decoration: none;
+    }
+
+    /* Sections */
+    section {
+      padding: 48px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+    }
+
+    .section-title {
+      font-size: 1.3rem;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 0.9px;
+      border-left: 4px solid var(--primary);
+      padding-left: 12px;
+      margin-bottom: 22px;
+    }
+
+    /* About & Quick Facts */
+    .about-text {
+      font-size: 1rem;
+      color: var(--text);
+      margin-bottom: 24px;
+      max-width: 920px;
+    }
+
+    .quick-facts {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+    }
+
+    .fact-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: 4px;
+      padding: 14px 16px;
+    }
+
+    .fact-card strong {
+      display: block;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--primary);
+      margin-bottom: 4px;
+    }
+
+    .fact-card span {
+      font-size: 0.92rem;
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    /* Skills */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 16px;
+    }
+
+    .skill-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 18px;
+    }
+
+    .skill-card h3 {
+      font-size: 0.98rem;
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+
+    .skill-card p {
+      font-size: 0.89rem;
+      color: var(--text-muted);
+    }
+
+    /* Experience */
+    .job {
+      margin-bottom: 26px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .job:last-child {
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .job-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .job-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .job-company {
+      font-size: 0.93rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .job-date {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+
+    .job ul {
+      margin-left: 20px;
+      font-size: 0.94rem;
+      color: var(--text);
+    }
+
+    .job li {
+      margin-bottom: 5px;
+    }
+
+    /* Projects */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 18px;
+    }
+
+    .project-card {
+      background-color: #ffffff;
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--primary);
+      border-radius: 6px;
+      padding: 20px;
+    }
+
+    .project-card h3 {
+      font-size: 1.02rem;
+      color: var(--primary);
+      margin-bottom: 4px;
+    }
+
+    .project-status {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      margin-bottom: 8px;
+    }
+
+    .project-card p {
+      font-size: 0.91rem;
+      color: var(--text-muted);
+    }
+
+    /* Certifications & Education */
+    .cred-list {
+      list-style: none;
+    }
+
+    .cred-list li {
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.95rem;
+    }
+
+    .cred-list li:last-child {
+      border-bottom: none;
+    }
+
+    .cred-list strong {
+      color: var(--primary);
+    }
+
+    /* Profiles of Interest */
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .tag {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--primary);
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+
+    /* Languages */
+    .lang-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+    }
+
+    .lang-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 16px;
+    }
+
+    .lang-card strong {
+      display: block;
+      color: var(--primary);
+      font-size: 0.98rem;
+      margin-bottom: 2px;
+    }
+
+    .lang-card span {
+      font-size: 0.89rem;
+      color: var(--text-muted);
+    }
+
+    /* Creative Side Projects */
+    .side-project {
+      background-color: var(--surface);
+      border: 1px dashed #94a3b8;
+      border-radius: 6px;
+      padding: 18px 20px;
+    }
+
+    .side-project h3 {
+      font-size: 1rem;
+      color: var(--primary);
+      margin-bottom: 4px;
+    }
+
+    .side-project p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 16px;
+      font-size: 0.94rem;
+    }
+
+    .contact-item strong {
+      display: block;
+      color: var(--primary);
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 3px;
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--primary-dark);
+      color: #cbd5e1;
+      text-align: center;
+      padding: 22px 16px;
+      font-size: 0.83rem;
+    }
+
+    /* Back to Top Button */
+    #backToTop {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      background-color: var(--primary);
+      color: #ffffff;
+      border: none;
+      border-radius: 4px;
+      padding: 10px 14px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: none;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    #backToTop:hover {
+      background-color: var(--accent);
+    }
+
+    @media (max-width: 720px) {
+      .nav-links {
+        display: none;
+      }
+      header.hero {
+        padding: 52px 0 46px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="container nav-inner">
+      <div class="nav-brand">Almer Acuna</div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#languages">Languages</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container">
+      <h1>ALMER DE JESUS ACUNA PADILLA</h1>
+      <p class="hero-title">Systems Engineer | Systems Administrator &amp; IT Automation</p>
+      <div class="hero-relocation">Open to Relocation to Germany | EU Blue Card Eligible</div>
+      <p class="hero-location">Based in Barranquilla, Colombia &mdash; Available for relocation to Germany</p>
+      <div class="hero-buttons">
+        <a href="docs/hv-almer-acuna.pdf" target="_blank" rel="noopener" class="btn btn-primary">View CV</a>
+        <a href="#contact" class="btn btn-outline">Contact</a>
+        <a href="https://linkedin.com/in/almer-acuna" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section id="about">
+      <h2 class="section-title">About</h2>
+      <p class="about-text">
+        Systems Engineer with 6+ years administering internal systems, databases, and digital platforms for clients in Colombia, Mexico, and the United States. I am targeting a Systems Administrator / Systems Engineer role in Germany, working in English (B2) while learning German (A1) for daily life and integration. I specialize in systems administration, user lifecycle and access management, backups and business continuity, security controls, and process automation with AI to reduce manual work and operational errors. I approach every process as a system: I analyze requirements, define each step in detail, design the solution, test it, and deploy it. My degree is under evaluation for Germany via ZAB and I am eligible for the EU Blue Card.
+      </p>
+      <div class="quick-facts">
+        <div class="fact-card">
+          <strong>Work Language</strong>
+          <span>English B2 &mdash; Professional Working Proficiency</span>
+        </div>
+        <div class="fact-card">
+          <strong>German</strong>
+          <span>A1 &mdash; Basic, actively learning</span>
+        </div>
+        <div class="fact-card">
+          <strong>Work Authorization</strong>
+          <span>EU Blue Card Eligible</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Systems Administration &amp; Cloud</h3>
+          <p>Windows &amp; Linux Administration, Microsoft 365 Administration, User Accounts &amp; Access Control (IAM), Active Directory, System Configuration, Patch Management, Monitoring, Backup &amp; Recovery, Vercel, cPanel</p>
+        </div>
+        <div class="skill-card">
+          <h3>Automation &amp; AI</h3>
+          <p>Process Automation, AI Assistants &amp; Bots, Prompt Engineering, Workflow Automation, Automated Reporting, AI-Assisted Development</p>
+        </div>
+        <div class="skill-card">
+          <h3>Databases &amp; Web Systems</h3>
+          <p>SQL, Database Administration &amp; Validation, MySQL, PostgreSQL, SQL Server, WordPress CMS Administration, Web Platform Administration, HTML5, CSS3, JavaScript, PHP</p>
+        </div>
+        <div class="skill-card">
+          <h3>IT Service Management &amp; Security</h3>
+          <p>ITIL-based Incident &amp; Change Management, Documentation, Security Hardening, Systems Thinking &amp; Programming Logic</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2 class="section-title">Experience</h2>
+
+      <div class="job">
+        <div class="job-header">
+          <div>
+            <span class="job-title">IT Systems Consultant &amp; Automation Specialist</span>
+            <span class="job-company"> | Independent</span>
+          </div>
+          <span class="job-date">Oct 2023 &ndash; Present</span>
+        </div>
+        <ul>
+          <li>Administer web systems, platforms, and databases for multiple clients, ensuring uptime, data integrity, and business continuity.</li>
+          <li>Design and implement process automations and AI-powered assistants / bots, reducing manual processing time and operational errors.</li>
+          <li>Manage user access, system configurations, backups, and system documentation.</li>
+          <li>Coordinate platform deployments, system updates, and maintenance windows.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div>
+            <span class="job-title">Web Systems Administrator</span>
+            <span class="job-company"> | HEAVEN MARKETING SOLUTIONS S.A.S. &mdash; Clients in Mexico &amp; USA</span>
+          </div>
+          <span class="job-date">Jun 2023 &ndash; Aug 2023</span>
+        </div>
+        <ul>
+          <li>Administered and deployed corporate WordPress systems for international clients, managing hosting, databases, updates, and security.</li>
+          <li>Optimized system performance and ensured platform availability and data consistency.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div>
+            <span class="job-title">Systems Administration Intern</span>
+            <span class="job-company"> | LBH COLOMBIA S.A.S.</span>
+          </div>
+          <span class="job-date">Jul 2022 &ndash; Oct 2022</span>
+        </div>
+        <ul>
+          <li>Administered internal systems, managed user accounts and access, and documented system procedures.</li>
+          <li>Supported incident resolution and system monitoring under ITIL practices.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div>
+            <span class="job-title">Systems Analyst &amp; Internal Systems Administrator</span>
+            <span class="job-company"> | PROSERIN S.A.S.</span>
+          </div>
+          <span class="job-date">Jun 2019 &ndash; Aug 2020</span>
+        </div>
+        <ul>
+          <li>Administered internal systems and vendor platforms, managing user access, data validation, and operational reporting.</li>
+          <li>Automated reporting with Excel macros and SQL queries, improving accuracy and reporting time.</li>
+          <li>Maintained system documentation and supported process standardization.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div>
+            <span class="job-title">Systems &amp; Data Support</span>
+            <span class="job-company"> | GENEG &amp; COMPAS S.A.</span>
+          </div>
+          <span class="job-date">May 2017 &ndash; Jan 2019</span>
+        </div>
+        <ul>
+          <li>Supported systems administration, database validation, daily system testing, and incident logging.</li>
+          <li>Translated business requirements into system configurations and coordinated maintenance schedules.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <h3>NeoCountries</h3>
+          <span class="project-status">Published on Google Play Store</span>
+          <p>System design, database design, deployment, and maintenance. Built with AI-assisted development.</p>
+        </div>
+        <div class="project-card">
+          <h3>Knowledgfeed</h3>
+          <span class="project-status">In Development (2026)</span>
+          <p>Designing system architecture, database structure, and core features for a knowledge management platform. Currently defining functionalities and building MVP. Built with AI-assisted development.</p>
+        </div>
+        <div class="project-card">
+          <h3>Corporate Web Systems for International Clients</h3>
+          <span class="project-status">Production Systems</span>
+          <p>Administration and deployment of corporate systems in WordPress / WooCommerce / Shopify.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications">
+      <h2 class="section-title">Certifications &amp; Education</h2>
+      <ul class="cred-list">
+        <li><strong>B.S. in Systems Engineering</strong> &mdash; Corporacion Politecnica de la Costa Atlantica, Colombia | Oct 2023 &mdash; Degree evaluation for Germany via ZAB &mdash; Eligible for EU Blue Card</li>
+        <li><strong>ITIL 4 Foundation</strong> &mdash; Certified 2026</li>
+        <li><strong>Microsoft Azure Fundamentals (AZ-900)</strong> &mdash; Certified 2026</li>
+        <li><strong>Microsoft 365 Administrator (MS-102)</strong> &mdash; Certified 2026</li>
+        <li><strong>IT Security Controls</strong> &mdash; SENA, 2019</li>
+      </ul>
+    </section>
+
+    <section id="profiles">
+      <h2 class="section-title">Profiles of Interest</h2>
+      <div class="tags">
+        <span class="tag">Systems Administrator</span>
+        <span class="tag">IT Systems Administrator</span>
+        <span class="tag">Systems Engineer</span>
+        <span class="tag">Microsoft 365 Administrator</span>
+        <span class="tag">IT Automation Specialist</span>
+        <span class="tag">IT Systems &amp; Infrastructure Administrator</span>
+      </div>
+    </section>
+
+    <section id="languages">
+      <h2 class="section-title">Languages</h2>
+      <div class="lang-grid">
+        <div class="lang-card">
+          <strong>Spanish</strong>
+          <span>Native</span>
+        </div>
+        <div class="lang-card">
+          <strong>English</strong>
+          <span>B2 (Upper Intermediate) &mdash; IELTS B2 / Duolingo 115+</span>
+        </div>
+        <div class="lang-card">
+          <strong>German</strong>
+          <span>A1 (Basic) &mdash; Goethe-Zertifikat A1</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="creative">
+      <h2 class="section-title">Creative Side Projects</h2>
+      <div class="side-project">
+        <h3>SimpleNature Press</h3>
+        <p>Personal creative project &mdash; Illustrated books and digital publishing with AI-assisted design. NOT part of my systems engineering work.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title">Contact</h2>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <strong>Email</strong>
+          <a href="mailto:almerap17@gmail.com">almerap17@gmail.com</a>
+        </div>
+        <div class="contact-item">
+          <strong>Phone</strong>
+          <a href="tel:+573001865445">+57 300 186 5445</a>
+        </div>
+        <div class="contact-item">
+          <strong>LinkedIn</strong>
+          <a href="https://linkedin.com/in/almer-acuna" target="_blank" rel="noopener">linkedin.com/in/almer-acuna</a>
+        </div>
+        <div class="contact-item">
+          <strong>Location</strong>
+          <span>Barranquilla, Colombia (Relocating to Germany)</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    &copy; 2026 Almer De Jesus Acuna Padilla &bull; Systems Engineer | Open to Relocation to Germany &bull; EU Blue Card Eligible
+  </footer>
+
+  <button id="backToTop" type="button" aria-label="Back to top">&uarr; Top</button>
+
+  <script>
+    const backToTopBtn = document.getElementById("backToTop");
+    window.addEventListener("scroll", function () {
+      if (window.scrollY > 300) {
+        backToTopBtn.style.display = "block";
+      } else {
+        backToTopBtn.style.display = "none";
+      }
+    });
+    backToTopBtn.addEventListener("click", function () {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>
+
+</body>
+</html>
